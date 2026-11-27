@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ashhad — personal portfolio, ideas, and projects.">
+  <meta name="theme-color" content="#080914">
+  <title>Ashhad | AshuProp</title>
+  <style>
+    :root{--bg:#080914;--surface:#111326;--surface2:#171a32;--text:#f5f6ff;--muted:#a7abc5;--purple:#9b7cff;--blue:#68a5ff;--line:rgba(185,180,255,.16);--glow:rgba(128,91,255,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 75% -10%,rgba(93,65,190,.30),transparent 38%),radial-gradient(ellipse at 5% 35%,rgba(40,102,190,.13),transparent 34%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,90%);margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.2rem;font-weight:900;letter-spacing:.08em}.brand b{background:linear-gradient(90deg,var(--purple),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}.links{display:flex;gap:27px;color:var(--muted);font-size:.92rem}.links a:hover{color:#fff}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px;padding:70px 0 95px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#c4b4ff;text-transform:uppercase;letter-spacing:.17em;font-size:.75rem;font-weight:800}.dot{height:7px;width:7px;border-radius:50%;background:#8dffca;box-shadow:0 0 14px #8dffca}.hero h1{font-size:clamp(3.2rem,8vw,6.5rem);line-height:.99;letter-spacing:-.075em;margin:22px 0}.gradient{background:linear-gradient(100deg,#c3aaff 8%,#7eb9ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.intro{max-width:590px;color:var(--muted);font-size:1.1rem}.buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.button{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border:1px solid var(--line);border-radius:12px;font-weight:750;transition:.2s}.button:hover{transform:translateY(-3px);border-color:var(--purple)}.button.primary{background:linear-gradient(110deg,#9876ff,#679fff);border:0;color:#090a17;box-shadow:0 12px 35px var(--glow)}
+    .photo-wrap{position:relative;justify-self:center;width:min(340px,80vw);aspect-ratio:4/5;border-radius:30px;padding:1px;background:linear-gradient(145deg,#a78bfa,#4e8fff 55%,rgba(255,255,255,.08));box-shadow:0 25px 90px rgba(73,75,190,.2)}.photo-inner{height:100%;width:100%;border-radius:29px;background:linear-gradient(145deg,#1c1b3a,#101426);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;text-align:center;padding:20px}.photo-inner img{display:none;width:100%;height:100%;object-fit:cover;border-radius:24px}.avatar{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;font-size:2.5rem;font-weight:850;background:linear-gradient(135deg,#a78bfa,#67a9ff);color:#090a17;margin-bottom:20px;box-shadow:0 10px 45px var(--glow)}.photo-inner strong{font-size:1.2rem}.photo-inner span{color:var(--muted);font-size:.88rem}.photo-hint{margin-top:20px;padding:9px 13px;border:1px solid var(--line);border-radius:9px;color:#d2caff;font-size:.78rem}
+    section.content{padding:86px 0;border-top:1px solid var(--line)}.kicker{color:#bba8ff;font-size:.75rem;font-weight:850;letter-spacing:.18em;text-transform:uppercase}.heading{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1.1;letter-spacing:-.055em;margin:12px 0 28px}.muted{color:var(--muted)}.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.about p{font-size:1.05rem;margin-top:0}.glass,.card{background:linear-gradient(145deg,rgba(25,27,53,.92),rgba(15,18,35,.92));border:1px solid var(--line);border-radius:20px;padding:25px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stats small{display:block;color:var(--muted);font-size:.8rem}.stats strong{display:block;margin-top:5px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{min-height:205px;transition:.2s}.card:hover{transform:translateY(-5px);border-color:rgba(155,124,255,.55)}.icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(155,124,255,.14);color:#c9b9ff;font-size:1.2rem}.card h3{margin:17px 0 7px}.card p{margin:0;color:var(--muted);font-size:.93rem}.contact{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.contact p{max-width:570px;color:var(--muted)}footer{padding:28px 0;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;min-height:auto;padding:65px 0 80px}.photo-wrap{grid-row:1;width:min(260px,72vw)}.hero-copy{grid-row:2}.about,.cards{grid-template-columns:1fr}.links{gap:14px;font-size:.82rem}.nav{height:72px}.hero h1{font-size:clamp(3rem,15vw,5rem)}section.content{padding:68px 0}}
+    @media(max-width:430px){.links a:nth-child(2){display:none}.stats{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header class="container nav">
+    <a class="brand" href="#home">ASHU<b>PROP</b>.</a>
+    <nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Interests</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="container hero" id="home" style="border:0">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> Welcome to my corner of the internet</div>
+        <h1>Hey, I'm<br><span class="gradient">Ashhad.</span></h1>
+        <p class="intro">Curious mind. Lifelong learner. Building ideas into reality, one step at a time. This is my personal space to share my journey, interests, and the things I create.</p>
+        <div class="buttons"><a class="button primary" href="#about">Explore my world&nbsp; ↗</a><a class="button" href="#contact">Say hello</a></div>
+      </div>
+      <div class="photo-wrap">
+        <div class="photo-inner">
+          <!-- To add your photo: place it in this folder as profile.jpg and uncomment the img line below. -->
+          <div class="avatar" id="initials">A</div>
+          <strong>Ashhad</strong>
+          <span>Personal space · AshuProp</span>
+          <div class="photo-hint">Your profile photo goes here</div>
+          <!-- <img src="profile.jpg" alt="Ashhad's profile photo"> -->
+        </div>
+      </div>
+    </section>
+
+    <section class="content" id="about">
+      <div class="container">
+        <div class="kicker">01 / A little introduction</div>
+        <h2 class="heading">More about me.</h2>
+        <div class="about">
+          <p class="muted">I'm Ashhad. I enjoy discovering how things work, learning new skills, and exploring creative ideas. AshuProp is my digital home — a place to document what I'm learning, share projects, and keep growing.</p>
+          <div class="glass stats">
+            <div><small>My space</small><strong>AshuProp</strong></div>
+            <div><small>Based in</small><strong>India</strong></div>
+            <div><small>What I enjoy</small><strong>Learning & creating</strong></div>
+            <div><small>Mindset</small><strong>Always curious</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content" id="projects">
+      <div class="container">
+        <div class="kicker">02 / What I'm into</div>
+        <h2 class="heading">Curiosity in action.</h2>
+        <div class="cards">
+          <article class="card"><div class="icon">⌘</div><h3>Technology</h3><p>Exploring digital tools, useful tech, and how things work behind the screen.</p></article>
+          <article class="card"><div class="icon">✦</div><h3>Creative ideas</h3><p>Experimenting with design, fresh concepts, and ways to bring ideas to life.</p></article>
+          <article class="card"><div class="icon">↗</div><h3>Personal projects</h3><p>Making small things, learning from the process, and improving with every attempt.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content" id="contact">
+      <div class="container contact">
+        <div><div class="kicker">03 / Get in touch</div><h2 class="heading">Have something in mind?</h2><p>I'd be happy to connect. Add your preferred email or social profile link to make this section yours.</p></div>
+        <div class="buttons">
+          <a class="button primary" href="mailto:hello@example.com">Email Ashhad ↗</a>
+          <a class="button" href="https://www.instagram.com/ainashd02?avpt=YXZ1eGQ0bmZ5dGt4" target="_blank" rel="noopener noreferrer" aria-label="Visit Ashhad on Instagram">◎ Follow on Instagram ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container"><span>© <span id="year"></span> AshuProp · Made by Ashhad</span><span>Stay curious. Keep creating.</span></footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
